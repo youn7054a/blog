@@ -1,0 +1,10 @@
+body { word-break: keep-all; overflow-wrap: anywhere; }
+.post-content { line-height: 1.85; }
+.home-info .entry-header::before {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 4px;
+  background: #5485ee;
+  margin-bottom: 1rem;
+}
