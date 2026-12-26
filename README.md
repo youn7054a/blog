@@ -1,4 +1,4 @@
-# 범진의 개발 노트
+# 범진의 이것저것 | Bumjin's miscellaneous
 
 [블로그](https://youn7054a.github.io/blog/) · [테스트 글](https://youn7054a.github.io/blog/posts/test/)
 

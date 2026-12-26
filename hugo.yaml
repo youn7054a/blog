@@ -1,17 +1,21 @@
 baseURL: https://youn7054a.github.io/blog/
-title: 범진의 개발 노트
+title: 범진의 이것저것 | Bumjin's miscellaneous
 theme: PaperMod
 defaultContentLanguage: ko
 hasCJKLanguage: true
 params:
-  description: 코드를 쓰며 배운 것과 작은 실험을 기록합니다.
+  label:
+    text: |-
+      범진의 이것저것
+      Bumjin's miscellaneous
+  description: 그냥 이것 저것 생각을 남겨보겠습니다
   defaultTheme: auto
   ShowCodeCopyButtons: true
   ShowReadingTime: true
   DateFormat: "2006년 1월 2일"
   homeInfoParams:
-    Title: 안녕하세요, 범진입니다.
-    Content: 코드를 쓰며 배운 것과 작은 실험을 기록합니다.
+    Title: 안녕하세요, 윤범진입니다.
+    Content: 그냥 이것 저것 생각을 남겨보겠습니다
 menu:
   main:
     - name: 글 목록
@@ -20,3 +24,7 @@ menu:
     - name: GitHub
       url: https://github.com/youn7054a
       weight: 2
+
+# Preserve the line break in the bilingual header.
+minify:
+  disableHTML: true
